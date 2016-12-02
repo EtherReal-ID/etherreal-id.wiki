@@ -1,4 +1,4 @@
-Once a request for a new **etherReal-IÐ** is ready and waiting at the Pretorian Main Ledger, someone may ask you to validate him (unless you are creating a **etherReal-Ξntity** by yourself)
+Once a request for a new **etherReal-IÐ** is ready (https://github.com/EtherReal-ID/etherreal-id/wiki/Requesting-a-new-etherReal-I%C3%90) and waiting at the Pretorian Main Ledger, someone may ask you to validate him (unless you are creating a **etherReal-Ξntity** by yourself)
 
 
 ***
