@@ -67,20 +67,20 @@ An etherReal-IÐ is the sum of a users credentials, digital relationships and ot
     bool public checkimage;             //  (IMP)       public  validate
 
     //how many times id was checked
-    uint public idcheck;                //              public  validate
+    uint public idcheck;                //  (IMP)       public  validate
 
     //how many times passport was checked
-    uint public passportcheck;		//              public  validate
+    uint public passportcheck;		//  (IMP)       public  validate
 
     //how many times image was checked 
         (or each of the previous images!)
-    uint public checkimageamount;       //              public  validate
+    uint public checkimageamount;       //  (IMP)       public  validate
 
     //amount complaints
-    uint public blackflags;		//   (IMP)      variable validate
+    uint public blackflags;		//  (IMP)       variable validate
 
     //points
-    uint rating;			//   (IMP)      variable validate
+    uint rating;			//  (IMP)       variable validate
 
 
     //wallet automatism
