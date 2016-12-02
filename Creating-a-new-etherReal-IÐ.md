@@ -11,6 +11,9 @@ Since in different states, different people may have the same real-id-number, if
 After 24h, in the extreme case that another asker in a different state has your same real-id-number, he now can overwrite your request on the index, and has now 24h to complete the procedure and let you restart yours.
 
 
+***
+
+
 function requestNewEtherRealIÐ(string name,string id,string location,bool entity)returns(bool){
 
    //in case the request is for a etherReal-Ξntity, so the request must come from an existing etherReal-IÐ, otherwise it can come form any kind of wallet. The asker wallet (and its relative password: etherReal-KΞY) will be the controller of the etherReal-IÐ resulting from the registration. The user can change it later or add further etherReal-IÐ or anonymous wallets in order to control it.
