@@ -19,9 +19,9 @@ An etherReal-IÐ is the sum of a users credentials, digital relationships and ot
 
 ### string public standard = 'etherRe.al 0.1';
 
-C.R.U.D = Create, Retrieve, Update, Delete
 
 
+                                          C.R.U.D = Create, Retrieve, Update, Delete
 
        Variables                             Create    Retreave   Update     
                                                                   Delete
@@ -77,17 +77,17 @@ C.R.U.D = Create, Retrieve, Update, Delete
     uint public idcheck;                //  (IMP)       validate   
 
     //how many times passport was checked
-    uint public passportcheck;		//  (IMP)       validate   
+    uint public passportcheck;          //  (IMP)       validate   
 
     //how many times image was checked 
         (or each of the previous images!)
     uint public checkimageamount;       //  (IMP)       validate   
 
     //amount complaints
-    uint public blackflags;	        //  (IMP)       variable validate
+    uint public blackflags;             //  (IMP)       validate
 
     //points
-    uint rating;                        //  (IMP)       variable validate
+    uint rating;                        //  (IMP)       validate
 
 
     //wallet automatism
