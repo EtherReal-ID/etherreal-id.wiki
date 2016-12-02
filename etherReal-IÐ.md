@@ -19,68 +19,75 @@ An etherReal-IÐ is the sum of a users credentials, digital relationships and ot
 
 ### string public standard = 'etherRe.al 0.1';
 
-    string public name;                 //  (GEN)       fixed  
+C.R.U.D = Create, Retrieve, Update, Delete
+
+
+
+       Variables                             Create    Retreave   Update     
+                                                                  Delete
+
+    string public name;                 //  (GEN)                  fixed  
 
     //birthday unix time
-    uint public birthday;               //  (GEN)       fixed   open?
+    uint public birthday;               //  (GEN)                  fixed
 
     //owner birth location
-    string public bornlocation;         //  (GEN)       fixed   open?
+    string public bornlocation;         //  (GEN)                  fixed   
 
     //State issued credentials  
         (e.g. passport, id card number)       
-    string public state-issued-id;      //  (USR)       fixed   hidden  
-    string public passport;             //  (USR)       fixed   hidden
-    string public birth certificate     //  (USR)       fixed   hidden
-    string public national insurance No.//  (USR)       fixed   hidden
+    string public state-issued-id;      //  (USR)                  fixed     
+    string public passport;             //  (USR)                  fixed   
+    string public birth certificate     //  (USR)                  fixed   
+    string public national insurance No.//  (USR)                  fixed   
 
     //the wallet controlling the smartid
-    address public smartIDowner;        //  (MOD)       public  custom  
+    address public smartIDowner;        //  (MOD)       custom        
 
-    address[] public wallets;           //  (MOD)       public  custom
+    address[] public wallets;           //  (MOD)       custom     
 
-    address[] public family;            //  (MOD)       public  custom
+    address[] public family;            //  (MOD)       custom     
 
     //real address
-    string public physicaladdress;	//  (MOD)       public  custom  (may change time after time)
+    string public physicaladdress;      //  (MOD)       custom     
 
     //email
         (can have many)    
-    string public email;                //  (MOD)       public  custom
+    string public email;                //  (MOD)       custom     
 
 
-    address[] public validators;        //  (MOD)       public  validate
-    uint[] public validatorsWhat;       //  (MOD)       public  validate
+    address[] public validators;        //  (MOD)       validate     
+    uint[] public validatorsWhat;       //  (MOD)       validate   
 
-    address[] public validated;         //  (MOD)       public  validate
-    uint[] public validatedWhat;        //  (MOD)       public  validate
+    address[] public validated;         //  (MOD)       validate   
+    uint[] public validatedWhat;        //  (MOD)       validate   
 
     //last time image was updated
-    uint public lastImageUpdate;        //  (IMP)       public  validate
+    uint public lastImageUpdate;        //  (IMP)       validate   
 
     //last time a validation was made
-    uint public lastCheck;		//  (IMP)       public  validate
+    uint public lastCheck;              //  (IMP)       validate   
 
-    bool public checkemail;		//  (IMP)       public  validate
-    bool public checkaddress;           //  (IMP)       public  validate
-    bool public ispopa;                 //  (IMP)       public  validate
-    bool public checkimage;             //  (IMP)       public  validate
+    bool public checkemail;             //  (IMP)       validate   
+    bool public checkaddress;           //  (IMP)       validate   
+    bool public ispopa;                 //  (IMP)       validate   
+    bool public checkimage;             //  (IMP)       validate   
 
     //how many times id was checked
-    uint public idcheck;                //  (IMP)       public  validate
+    uint public idcheck;                //  (IMP)       validate   
 
     //how many times passport was checked
-    uint public passportcheck;		//  (IMP)       public  validate
+    uint public passportcheck;		//  (IMP)       validate   
 
     //how many times image was checked 
         (or each of the previous images!)
-    uint public checkimageamount;       //  (IMP)       public  validate
+    uint public checkimageamount;       //  (IMP)       validate   
 
     //amount complaints
-    uint public blackflags;		//  (IMP)       variable validate
+    uint public blackflags;	        //  (IMP)       variable validate
 
     //points
-    uint rating;			//  (IMP)       variable validate
+    uint rating;                        //  (IMP)       variable validate
 
 
     //wallet automatism
