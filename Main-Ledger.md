@@ -28,3 +28,6 @@ EtherRe.al Main Ledger
 
     //find out the referring smartID for a secondary wallet
     mapping(address => address) public registeredWalletsOwner;
+
+    //holds temporary the new-id-request while in standby
+    mapping(address => string) public waitingIDcard;   
