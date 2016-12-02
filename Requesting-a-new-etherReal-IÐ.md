@@ -44,3 +44,23 @@ function requestNewEtherRealIÐ(string name,string id,string location,bool entit
 
 }
 
+
+***
+
+
+function resetRequest(string id)returns(bool){
+
+   //after 6000 blocks, anyone with your same real-id-card number (in a different state of the world) can ask to delete overwrite your request on the index
+
+   if(block.number<requestblock[id]+6000)throw;
+
+   idRequest[id]=false;
+
+   return true;
+
+}
+
+
+***
+
+Now you need a validator, that is a human beeing owning an etherReal-IÐ.
