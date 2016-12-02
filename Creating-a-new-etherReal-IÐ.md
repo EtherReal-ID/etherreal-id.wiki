@@ -1,0 +1,43 @@
+In order to create a new etherReal-IÐ you will have to find someone with an etherReal-IÐ and pass him some private data.
+You want to protect yourself and be sure that your data will be associated to your wallet and not to the wallet of your validator.
+
+The first thing to do is to call the Pretorian (main ledger) contract and request a new etherReal-IÐ, passing some basic data to be recognized later.
+
+Since in the future there may be many people making requests, and some of them may have similar data, the request is based on a triplet of informations.
+
+The blockchain as limits in termm of performance, therefore we will index each request only by the hashed real-id-card.
+Since in different states, different people may have the same real-id-number, if you request a new etherReal-IÐ you then have 24h to cplete the procedure and find someone able to validate you.
+
+After 24h, in the extreme case that another asker in a different state has your same real-id-number, he now can overwrite your request on the index, and has now 24h to complete the procedure and let you restart yours.
+
+
+function requestNewEtherRealIÐ(string name,string id,string location,bool entity)returns(bool){
+
+   //in case the request is for a etherReal-Ξntity, so the request must come from an existing etherReal-IÐ, otherwise it can come form any kind of wallet. The asker wallet (and its relative password: etherReal-KΞY) will be the controller of the etherReal-IÐ resulting from the registration. The user can change it later or add further etherReal-IÐ or anonymous wallets in order to control it.
+
+   if((entity)&&(!isEtherRealIÐ[msg.sender]))throw;
+
+   //in case a similar request exist (from similar real-id-card) it is rejected
+
+   if(idRequest[id])throw;
+
+   //enables the request using the hashed real-id-card number
+
+   idRequest[id]=true;
+
+   //saves the time and give 24h
+ 
+   requestblock[id]=block.number;
+
+   //adds the request to the waiting list, adding the wallet address that will control the etherReal-IÐ
+
+   request req=new request({name : name,id : id,location : location,owner : msg.sender});
+
+   //indexes the request using the hashed real-id-card number
+
+   idRequestsIndex[id]=req;
+
+   return true;
+
+}
+
