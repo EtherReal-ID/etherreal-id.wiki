@@ -7,13 +7,14 @@ An etherReal-IÐ is the sum of a users credentials, digital relationships and ot
     open        =   Data is both unencrypted (in the clear) and searchable by anyone  (ie what you can find on google)
     hidden      =   Data is publicly known to exist but is inecsessable without decryption key  
     private     =   Data is verifiable but not searchable without authorisation
-    constom     =   user can switch from public / hidden / private
+    cunstom     =   user can switch from public / hidden / private
     secret      =   Data is encrypted and   
     fixed       =   Noting can ever change this value.
-    passive     =   ??
+    validate    =   data can not be included until verified by third party
 
     (GEN)       =   Created during smartID generation
     (USR)       =   Can be updated/modified by user
+    (IMP)       =   Imposed by the system.  as a result of user actions
 							
 
 ### string public standard = 'etherRe.al 0.1';
@@ -48,38 +49,38 @@ An etherReal-IÐ is the sum of a users credentials, digital relationships and ot
     string public email;                //  (MOD)       public  custom
 
 
-    address[] public validators;        //  (MOD)       public  passive
-    uint[] public validatorsWhat;       //  (MOD)       public  passive
+    address[] public validators;        //  (MOD)       public  validate
+    uint[] public validatorsWhat;       //  (MOD)       public  validate
 
-    address[] public validated;         //  (MOD)       public  passive
-    uint[] public validatedWhat;        //  (MOD)       public  passive
+    address[] public validated;         //  (MOD)       public  validate
+    uint[] public validatedWhat;        //  (MOD)       public  validate
 
     //last time image was updated
-    uint public lastImageUpdate;        //  (   )       public  passive
+    uint public lastImageUpdate;        //  (IMP)       public  validate
 
     //last time a validation was made
-    uint public lastCheck;		//  (   )       public  passive
+    uint public lastCheck;		//  (IMP)       public  validate
 
-    bool public checkemail;		//              public  passive
-    bool public checkaddress;           //              public  passive
-    bool public ispopa;                 //              public  passive
-    bool public checkimage;             //              public  passive
+    bool public checkemail;		//  (IMP)       public  validate
+    bool public checkaddress;           //  (IMP)       public  validate
+    bool public ispopa;                 //  (IMP)       public  validate
+    bool public checkimage;             //  (IMP)       public  validate
 
     //how many times id was checked
-    uint public idcheck;                //              public passive
+    uint public idcheck;                //              public  validate
 
     //how many times passport was checked
-    uint public passportcheck;		//              public passive
+    uint public passportcheck;		//              public  validate
 
     //how many times image was checked 
         (or each of the previous images!)
-    uint public checkimageamount;       //              public passive
+    uint public checkimageamount;       //              public  validate
 
     //amount complaints
-    uint public blackflags;		//   (GEN)      variable passive
+    uint public blackflags;		//   (IMP)      variable validate
 
     //points
-    uint rating;			//              variable passive
+    uint rating;			//   (IMP)      variable validate
 
 
     //wallet automatism
