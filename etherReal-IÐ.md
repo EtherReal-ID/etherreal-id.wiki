@@ -1,3 +1,5 @@
+An etherReal-IÐ is the sum of a users credentials, digital relationships and other attested information, particulaly the interconnections with the etherReal-IÐs of others. The etherReal-IÐ stores this information in a VouchSafe
+
 
 ## smartID data structure. 
 
