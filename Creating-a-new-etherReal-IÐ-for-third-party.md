@@ -10,10 +10,11 @@ Once a request for a new **etherReal-IÐ** is ready (https://github.com/EtherRea
       //your **etherReal-IÐ** will accept orders only from you
       if(msg.sender!=etherRealIÐowner)throw;
 
-      if(!pretorian.registEretherRealIÐ(name,id,location))throw;
+      //Pretorian generates the new etherRealIÐ
+      if(!pretorian.registerEtherRealIÐ(name,id,location))throw;
 
+      //save the validated etherRealIÐ
       address temp=pretorian.lastCreated();
-
       validated.push(temp);
 
     }
