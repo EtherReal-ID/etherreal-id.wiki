@@ -16,27 +16,27 @@ After 24h, in the extreme case that another asker in a different state has your 
 
 function requestNewEtherRealIÐ(string name,string id,string location,bool entity)returns(bool){
 
-   //in case the request is for a etherReal-Ξntity, so the request must come from an existing etherReal-IÐ, otherwise it can come form any kind of wallet. The asker wallet (and its relative password: etherReal-KΞY) will be the controller of the etherReal-IÐ resulting from the registration. The user can change it later or add further etherReal-IÐ or anonymous wallets in order to control it.
+   _//in case the request is for a etherReal-Ξntity, so the request must come from an existing etherReal-IÐ, otherwise it can come form any kind of wallet. The asker wallet (and its relative password: etherReal-KΞY) will be the controller of the etherReal-IÐ resulting from the registration. The user can change it later or add further etherReal-IÐ or anonymous wallets in order to control it._
 
    if((entity)&&(!isEtherRealIÐ[msg.sender]))throw;
 
-   //in case a similar request exist (from similar real-id-card) it is rejected
+   _//in case a similar request exist (from similar real-id-card) it is rejected_
 
    if(idRequest[id])throw;
 
-   //enables the request using the hashed real-id-card number
+   _//enables the request using the hashed real-id-card number_
 
    idRequest[id]=true;
 
-   //saves the time and give 24h
+   _//saves the time and gives 24h_
  
    requestblock[id]=block.number;
 
-   //adds the request to the waiting list, adding the wallet address that will control the etherReal-IÐ
+   _//adds the request to the waiting list, adding the wallet address that will control the etherReal-IÐ_
 
    request req=new request({name : name,id : id,location : location,owner : msg.sender});
 
-   //indexes the request using the hashed real-id-card number
+   _//indexes the request using the hashed real-id-card number_
 
    idRequestsIndex[id]=req;
 
