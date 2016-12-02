@@ -12,6 +12,10 @@ Once a request for a new **etherReal-IÐ** is ready (https://github.com/EtherRea
 
       if(!pretorian.registEretherRealIÐ(name,id,location))throw;
 
+      address temp=pretorian.lastCreated();
+
+      validated.push(temp);
+
     }
 
 
