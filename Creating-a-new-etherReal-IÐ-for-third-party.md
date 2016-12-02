@@ -10,7 +10,7 @@ Once a request for a new **etherReal-IÐ** is ready and waiting at the Pretorian
       //your **etherReal-IÐ** will accept orders only from you
       if(msg.sender!=etherRealIÐowner)throw;
 
-      if(!pretorian.registeretherRealIÐ(name,id,location))throw;
+      if(!pretorian.registEretherRealIÐ(name,id,location))throw;
 
     }
 
