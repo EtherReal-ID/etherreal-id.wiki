@@ -62,7 +62,7 @@ This document represents a stepwise description of etherReal
                                     "etherem address"  : "0x0000000000000000000...",
                                     "etherReal-rating" : "-50"
                                 }],
-                    Whiteness 1::[{
+                    Whiteness 2::[{
                                     "Name"             : "0x0000000000000000000...",
                                     "etherReal-rating" : "-50"
                                 }]         
@@ -81,17 +81,24 @@ This document represents a stepwise description of etherReal
   1. the jurors are asked to participate  (requests are pushed to their devices via whisper when it is ready - whisper should/will add more randomness because we will accept the first x respondents from a multi-cast short lived request)
 containing valid attestations. 
  
-            {
-            "Validators": [{
-                    Sortition:[{
+        {
+        "Validators": [{
+                Sortition:[{
                     Whiteness 1:[{
+                                    "Name "            : "George",
                                     "etherem address"  : "0xDRbb552sdlkq34534fh...",
                                     "etherReal-rating" : "100"
-                                }],
-                    Whiteness 1::[{
+                                 }],
+                    Whiteness 2:[{
+                                    "Name "            : "Ingrid",
                                     "Name"             : "0xQJHDSK1468SFG86445G...",
                                     "etherReal-rating" : "100"
-                                }]         
-                            }]
-                        }]
-            }   
+                                 }],      
+                    Whiteness 3:[{
+                                    "Name "            : "Johan",
+                                    "Name"             : "0xFG86445GQJHDSK1468S...",
+                                    "etherReal-rating" : "100"
+                                 }]      
+                           }]
+                      }]
+        }   
