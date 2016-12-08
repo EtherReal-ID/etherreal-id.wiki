@@ -31,38 +31,38 @@ This document represents a stepwise description of etherReal
   1. Me Orange may add his Friends and Family as TRUSTED validators.  They have permission to sign his ID as containing valid attestations.  
 
         {
-        Validators": [{
-                Friends:[{
-                            Bob:[{
+        "Validators": [{
+                "Friends":[{
+                            "Bob":[{
                                     "Name"             : "Bob",
                                     "etherReal-rating" : "100"
                                 }],
-                            Craig:[{
+                            "Craig":[{
                                     "Name"             : "Craig",
                                     "etherReal-rating" : "100"
                                 }]         
                             }],
-                            Family:[{
+                            "Family":[{
 
-                            Mother:[{
+                            "Mother":[{
                                     "Name"             : "Mrs Orange",
                                     "etherReal-rating" : "100"
                                 }],
-                            Sister:[{
+                            "Sister":[{
                                     "Name"             : "Mrs Orange",
                                     "etherReal-rating" : "90"
                                 }],
-                            Wife:[{
+                            "Wife":[{
                                     "Name"             : "Mrs Orange",
                                     "etherReal-rating" : "100"
-                                }],
+                                }]
                             }],
-                Sortition:[{
-                    Whiteness 1:[{
+                "Sortition":[{
+                    "Whiteness 1":[{
                                     "etherem address"  : "0x0000000000000000000...",
                                     "etherReal-rating" : "-50"
                                 }],
-                    Whiteness 2::[{
+                    "Whiteness 2":[{
                                     "Name"             : "0x0000000000000000000...",
                                     "etherReal-rating" : "-50"
                                 }]         
@@ -83,18 +83,18 @@ containing valid attestations.
  
         {
         "Validators": [{
-                Sortition:[{
-                    Whiteness 1:[{
+                "Sortition":[{
+                    "Whiteness 1":[{
                                     "Name "            : "George",
                                     "etherem address"  : "0xDRbb552sdlkq34534fh...",
                                     "etherReal-rating" : "100"
                                  }],
-                    Whiteness 2:[{
+                    "Whiteness 2":[{
                                     "Name "            : "Ingrid",
                                     "Name"             : "0xQJHDSK1468SFG86445G...",
                                     "etherReal-rating" : "100"
                                  }],      
-                    Whiteness 3:[{
+                    "Whiteness 3":[{
                                     "Name "            : "Johan",
                                     "Name"             : "0xFG86445GQJHDSK1468S...",
                                     "etherReal-rating" : "100"
