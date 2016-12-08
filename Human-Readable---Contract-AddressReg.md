@@ -10,7 +10,9 @@ this may not be the best way to go about this? perhaps in line comment may be be
 
 ###contract AddressReg 
 
-        function setOwner(address _owner)  =  ??check if the call comes form the address owner??
+                  FUNCTION                 =                  DESCRIPTION 
+
+        function setOwner(address _owner)  =  check if the call comes form the address owner
         function AddressReg()              =   "
         function verify(address addr)      =  
         function deverify(address addr)    =
