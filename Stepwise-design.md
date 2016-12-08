@@ -16,7 +16,7 @@ This document represents a stepwise description of etherReal
 
 
 
-##ID credential- steps
+##ID credential / validation call - step
 #### *Mr Orange* has an "empty" etherReal-ID and he wishes to populate it with information.
 ---
    
@@ -28,16 +28,70 @@ This document represents a stepwise description of etherReal
     1. etc      : etc
  
   1. He calls for 'attestation' and his request is sent to [Sortition](https://github.com/EtherReal-ID/etherreal-id/wiki/Sortition)  (a contract that picks pseudo random values from a JSON) 
+  1. Me Orange may add his Friends and Family as TRUSTED validators.  They have permission to sign his ID as containing valid attestations.  
+
+        {
+        Validators": [{
+                Friends:[{
+                            Bob:[{
+                                    "Name"             : "Bob",
+                                    "etherReal-rating" : "100"
+                                }],
+                            Craig:[{
+                                    "Name"             : "Craig",
+                                    "etherReal-rating" : "100"
+                                }]         
+                            }],
+                            Family:[{
+
+                            Mother:[{
+                                    "Name"             : "Mrs Orange",
+                                    "etherReal-rating" : "100"
+                                }],
+                            Sister:[{
+                                    "Name"             : "Mrs Orange",
+                                    "etherReal-rating" : "90"
+                                }],
+                            Wife:[{
+                                    "Name"             : "Mrs Orange",
+                                    "etherReal-rating" : "100"
+                                }],
+                            }],
+                Sortition:[{
+                    Whiteness 1:[{
+                                    "etherem address"  : "0x0000000000000000000...",
+                                    "etherReal-rating" : "-50"
+                                }],
+                    Whiteness 1::[{
+                                    "Name"             : "0x0000000000000000000...",
+                                    "etherReal-rating" : "-50"
+                                }]         
+                            }]
+                        }]
+        }
+##Attestation / validation stage -
+#### *Mr Orange* has an etherReal-ID populated with information but non of it has been verified.  He could be anyone or anything anywhere.
+---
   1. Mr Orange may then select 3 jurors from the list.  (don't know if this helps?)
     1. Juror one : George [x]
     1. Juror one : Henry  [ ]
     1. Juror one : Ingrid [x]
     1. Juror one : Johan  [x]
     1. Juror one : Kelly  [ ]
-  1. the jurors are asked to participate  (requests are pushed to their devices via whisper when it is ready - whisper can add more randomness because we will accept the first x respondents from a multi-cast short lived request)
-   1.   
-
-##
-
-
-
+  1. the jurors are asked to participate  (requests are pushed to their devices via whisper when it is ready - whisper should/will add more randomness because we will accept the first x respondents from a multi-cast short lived request)
+containing valid attestations. 
+ 
+            {
+            "Validators": [{
+                    Sortition:[{
+                    Whiteness 1:[{
+                                    "etherem address"  : "0xDRbb552sdlkq34534fh...",
+                                    "etherReal-rating" : "100"
+                                }],
+                    Whiteness 1::[{
+                                    "Name"             : "0xQJHDSK1468SFG86445G...",
+                                    "etherReal-rating" : "100"
+                                }]         
+                            }]
+                        }]
+            }   
