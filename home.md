@@ -4,7 +4,7 @@ here we are going to create a psudo code layout of the parts to be built
 ---------------
 
 
-##brief description of the CONTRACTS
+##brief description of the components
 
 ###[etherReal-KΞY](https://github.com/EtherReal-ID/etherreal-id/wiki/etherReal-K%CE%9EY)
 An [etherReal-KΞY](https://github.com/EtherReal-ID/etherreal-id/wiki/etherReal-K%CE%9EY) is the "smart contract" that a user must use to access the admin rights of their etherReal-IÐ. The [etherReal-KΞY](https://github.com/EtherReal-ID/etherreal-id/wiki/etherReal-K%CE%9EY) is not uneque and if the user looses accss to, or control over, their [etherReal-KΞY](https://github.com/EtherReal-ID/etherreal-id/wiki/etherReal-K%CE%9EY) it can be revoked and a new [etherReal-KΞY](https://github.com/EtherReal-ID/etherreal-id/wiki/etherReal-K%CE%9EY) created.
